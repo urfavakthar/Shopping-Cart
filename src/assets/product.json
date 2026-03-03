@@ -1,0 +1,22 @@
+[
+  { "id": 201, "name": "Chicken Shawarma", "amt": "590", "shop": "Arabian Grill", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/6416559/pexels-photo-6416559.jpeg", "latest": "Yes" },
+  { "id": 202, "name": "Beef Burger", "amt": "650", "shop": "Burger Hub", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/15476361/pexels-photo-15476361.jpeg", "latest": "No" },
+  { "id": 203, "name": "Veggie Burger", "amt": "550", "shop": "Burger Hub", "type": "Veg", "pic": "https://images.pexels.com/photos/20722067/pexels-photo-20722067.jpeg", "latest": "No" },
+  { "id": 204, "name": "Grilled Chicken Sandwich", "amt": "450", "shop": "Cafe Delight", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/29177425/pexels-photo-29177425.jpeg", "latest": "Yes" },
+  { "id": 205, "name": "Margherita Pizza", "amt": "1099", "shop": "Italiano Pizza", "type": "Veg", "pic": "https://images.pexels.com/photos/19968430/pexels-photo-19968430.jpeg", "latest": "No" },
+  { "id": 206, "name": "Pepperoni Pizza", "amt": "1299", "shop": "Italiano Pizza", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/30504705/pexels-photo-30504705.jpeg", "latest": "Yes" },
+  { "id": 207, "name": "Chicken Fried Rice", "amt": "790", "shop": "Dragon Chinese", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/12392831/pexels-photo-12392831.jpeg", "latest": "No" },
+  { "id": 208, "name": "Veg Fried Rice", "amt": "650", "shop": "Dragon Chinese", "type": "Veg", "pic": "https://images.pexels.com/photos/35588196/pexels-photo-35588196.jpeg", "latest": "No" },
+  { "id": 209, "name": "Prawn Noodles", "amt": "850", "shop": "Dragon Chinese", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/17952224/pexels-photo-17952224.jpeg", "latest": "Yes" },
+  { "id": 210, "name": "Mutton Kottu", "amt": "370", "shop": "Ceylon Kottu House", "type": "Non-Veg", "pic": "https://www.licious.in/blog/wp-content/uploads/2020/06/KUTTU-PORATTA.jpg", "latest": "No" },
+  { "id": 211, "name": "Egg Kottu", "amt": "600", "shop": "Ceylon Kottu House", "type": "Non-Veg", "pic": "https://www.grandchancellor.lk/wp-content/uploads/2022/03/kottu.jpg", "latest": "No" },
+  { "id": 212, "name": "Cheese Pasta", "amt": "850", "shop": "Italiano Pasta", "type": "Veg", "pic": "https://images.pexels.com/photos/29653136/pexels-photo-29653136.jpeg", "latest": "Yes" },
+  { "id": 213, "name": "Spicy Chicken Wings", "amt": "790", "shop": "Hot Wings Cafe", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/20371525/pexels-photo-20371525.jpeg", "latest": "No" },
+  { "id": 214, "name": "BBQ Chicken Pizza", "amt": "1499", "shop": "Italiano Pizza", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/5639547/pexels-photo-5639547.jpeg", "latest": "Yes" },
+  { "id": 215, "name": "Chocolate Milkshake", "amt": "390", "shop": "Sweet Treats", "type": "Juice", "pic": "https://images.pexels.com/photos/5862147/pexels-photo-5862147.jpeg", "latest": "No" },
+  { "id": 216, "name": "Vanilla Ice Cream", "amt": "290", "shop": "Sweet Treats", "type": "IceCream", "pic": "https://images.pexels.com/photos/16560607/pexels-photo-16560607.jpeg", "latest": "No" },
+  { "id": 217, "name": "Chicken Biryani", "amt": "750", "shop": "Royal Biryani", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/4439740/pexels-photo-4439740.jpeg", "latest": "Yes" },
+  { "id": 218, "name": "Veg Biryani", "amt": "650", "shop": "Royal Biryani", "type": "Veg", "pic": "https://images.pexels.com/photos/7394819/pexels-photo-7394819.jpeg", "latest": "No" },
+  { "id": 219, "name": "Fish Curry Meal", "amt": "750", "shop": "Seafood Corner", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/35267289/pexels-photo-35267289.jpeg", "latest": "Yes" },
+  { "id": 220, "name": "Tandoori Chicken", "amt": "1299", "shop": "Spice Garden", "type": "Non-Veg", "pic": "https://images.pexels.com/photos/5031938/pexels-photo-5031938.jpeg", "latest": "No" }
+]
